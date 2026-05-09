@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Anime Love Site 💖</title>
+<title>Matching PFP 💖</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 
@@ -23,8 +23,8 @@ body{
     justify-content:center;
     align-items:center;
     background:
-    linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.65)),
-    url('https://images.unsplash.com/photo-1519125323398-675f0ddb6308?q=80&w=1600&auto=format&fit=crop');
+    linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.7)),
+    url('https://images.unsplash.com/photo-1518562180175-34a163b1a9a6?q=80&w=1600&auto=format&fit=crop');
 
     background-size:cover;
     background-position:center;
@@ -35,11 +35,11 @@ body{
 
 .glow{
     position:absolute;
-    width:350px;
-    height:350px;
-    background:#ff66c4;
+    width:400px;
+    height:400px;
+    background:#ff69b4;
     border-radius:50%;
-    filter:blur(140px);
+    filter:blur(150px);
     opacity:0.3;
     animation:pulse 4s infinite;
 }
@@ -60,7 +60,7 @@ body{
     position:absolute;
     width:15px;
     height:15px;
-    background:pink;
+    background:#ffc0cb;
     border-radius:15px 0px 15px 0px;
     transform:rotate(45deg);
     opacity:0.8;
@@ -83,45 +83,17 @@ body{
     }
 }
 
-/* Sparkles */
-
-.sparkle{
-    position:absolute;
-    width:4px;
-    height:4px;
-    border-radius:50%;
-    background:white;
-    animation:sparkleAnim 2s linear infinite;
-}
-
-@keyframes sparkleAnim{
-    0%{
-        transform:scale(0);
-        opacity:0;
-    }
-
-    50%{
-        transform:scale(1.5);
-        opacity:1;
-    }
-
-    100%{
-        transform:scale(0);
-        opacity:0;
-    }
-}
-
 /* Card */
 
 .card{
     width:90%;
-    max-width:430px;
+    max-width:450px;
     padding:35px;
     border-radius:30px;
     text-align:center;
 
     background:rgba(255,255,255,0.08);
-    backdrop-filter:blur(14px);
+    backdrop-filter:blur(15px);
 
     border:1px solid rgba(255,255,255,0.2);
 
@@ -153,13 +125,13 @@ h1{
     text-shadow:0 0 15px rgba(255,255,255,0.8);
 }
 
-.anime-text{
+.text{
     font-size:15px;
     line-height:1.8;
     color:#ffeaf6;
 }
 
-/* PFP */
+/* PFP Images */
 
 .pfp-wrap{
     display:flex;
@@ -170,8 +142,8 @@ h1{
 }
 
 .pfp{
-    width:115px;
-    height:115px;
+    width:120px;
+    height:120px;
     border-radius:50%;
     object-fit:cover;
 
@@ -185,11 +157,11 @@ h1{
 }
 
 .pfp:hover{
-    transform:scale(1.08) rotate(5deg);
+    transform:scale(1.08) rotate(4deg);
 }
 
 .heart{
-    font-size:30px;
+    font-size:32px;
     animation:heartbeat 1s infinite;
 }
 
@@ -209,7 +181,7 @@ h1{
     margin-top:25px;
     display:flex;
     justify-content:center;
-    gap:16px;
+    gap:15px;
 }
 
 button{
@@ -270,48 +242,36 @@ button{
 
 <div class="glow"></div>
 
-<!-- CARD -->
-
 <div class="card">
 
     <h1>Hey Princess 💖</h1>
 
-    <p class="anime-text">
-        Like anime soulmates under cherry blossoms... 🌸<br><br>
-        I think we'd look perfect together with matching PFPs ✨
+    <p class="text">
+        Like anime soulmates under fireworks ✨<br><br>
+        I think we'd look adorable with matching PFPs 🌸
     </p>
-
-    <!-- PFP SECTION -->
 
     <div class="pfp-wrap">
 
-        <!-- GIRL LEFT -->
-        <img 
-        src="https://kommodo.ai/i/ebWgWfXZisEB692MbH2S" 
-        class="pfp">
+        <!-- GIRL IMAGE -->
+        <img src="girl.png" class="pfp">
 
         <div class="heart">💗</div>
 
-        <!-- BOY RIGHT -->
-        <img 
-        src="https://kommodo.ai/i/CIeJoOW9dscIBfFLZFrO" 
-        class="pfp">
+        <!-- BOY IMAGE -->
+        <img src="boy.png" class="pfp">
 
     </div>
 
-    <p class="anime-text">
+    <p class="text">
         Soooo... 🥺<br>
         Will you match PFP with me? 💞
     </p>
-
-    <!-- BUTTONS -->
 
     <div class="buttons">
         <button class="yes" onclick="loveAccepted()">YES 💖</button>
         <button class="no">NO 😭</button>
     </div>
-
-    <!-- RESULT -->
 
     <div class="result" id="result">
         YAYYYYY 🌸💖<br>
@@ -347,24 +307,6 @@ function createSakura(){
 
 setInterval(createSakura,300);
 
-/* Sparkles */
-
-for(let i=0;i<45;i++){
-
-    const sparkle=document.createElement('div');
-
-    sparkle.classList.add('sparkle');
-
-    sparkle.style.left=Math.random()*100+'vw';
-    sparkle.style.top=Math.random()*100+'vh';
-
-    sparkle.style.animationDelay=
-    Math.random()*2+'s';
-
-    document.body.appendChild(sparkle);
-
-}
-
 /* YES BUTTON */
 
 function loveAccepted(){
@@ -373,7 +315,7 @@ function loveAccepted(){
 
 }
 
-/* ESCAPING NO BUTTON */
+/* NO BUTTON ESCAPE */
 
 const noBtn=document.querySelector('.no');
 
